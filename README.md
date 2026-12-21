@@ -5591,7 +5591,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Search Telegram's public catalog of channels, group chats and bots with live stats, categories and recent posts.
 - [TinyFish](https://docs.tinyfish.ai/mcp-integration) `https://agent.tinyfish.ai/mcp`
   [![TinyFish MCP connector](https://glama.ai/mcp/connectors/ai.tinyfish.agent/web-agent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.tinyfish.agent/web-agent)
-  🔐 - Web search with ranked results, page fetch as clean Markdown, and browser agents that navigate and fill forms on live sites.
+  🔐 - Web search, page fetch as clean Markdown, and browser agents that navigate and fill forms on live sites.
 - [Tollkit](https://tollkit.dev) `https://api.tollkit.dev/mcp`
   [![Tollkit MCP connector](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.UltraStarz/x402-extract)
   🔓 - Web pages and PDFs read in a real browser, token checks, SEC and US data; x402 pay-per-call, 3 free calls a day.
